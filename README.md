@@ -1,3 +1,36 @@
+<div align="center">
+
+# Cloak — Testing Environment
+
+### Talk, then vanish
+
+<img alt="HTML" src="https://img.shields.io/badge/HTML-0f766e?style=flat-square"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0f766e?style=flat-square"> <a href="https://cloak2.vercel.app"><img alt="Live" src="https://img.shields.io/badge/Live-Visit-2563eb?style=flat-square"></a>
+
+<p><a href="https://cloak2.vercel.app"><strong>Live site</strong></a> · <a href="https://github.com/yeasin363317-tech/Cloak-Testing-Environment-"><strong>Repository</strong></a></p>
+
+</div>
+
+---
+
+## About
+
+Testing environment and design documents for Cloak, an anonymous ephemeral chat application. No accounts, no persistent identity, no message history that outlives the room.
+
+## Features
+
+<table>
+<tr><td><strong>Room codes for joining chats</strong></td></tr><tr><td><strong>Architecture, roadmap and security docs included</strong></td></tr>
+</table>
+
+## Tech Stack
+
+<table>
+<tr><td>HTML</td></tr><tr><td>JavaScript</td></tr>
+</table>
+
+<details>
+<summary><strong>Project notes (original README)</strong></summary>
+
 # Cloak — talk, then vanish
 
 Cloak is an anonymous, ephemeral chat application. No accounts, no persistent identity, no message history that outlives the room. Create a room, share a 6-character code, talk — and when the room closes, every trace of it (messages, membership, room record) is permanently deleted.
@@ -56,3 +89,13 @@ Nothing in the client talks to the database directly except two tables (`message
 - **`SECURITY.md`** — what's protected, what's a known accepted trade-off, and why
 - **`SCALABILITY.md`** — what happens as usage grows, and what breaks first
 - **`ROADMAP.md`** — what's planned next, including a future account system
+
+</details>
+
+---
+
+<div align="center">
+
+<sub>Built by <a href="https://github.com/yeasin363317-tech">Yeasin Arafat</a> · Made in Bangladesh</sub>
+
+</div>
